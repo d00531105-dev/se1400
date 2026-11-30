@@ -50,36 +50,10 @@ nav {
     width: full;
     grid-area: 2/2/2/12;
     background-color: #FCF2DD;
-    height: 750px;
+    height: auto;
     padding: 0;
     margin: 0;
 }
-.mainhalf{
-    width: full;
-    grid-area: 2/2/2/12;
-    background-color: #FCF2DD;
-    height: 850px;
-    padding: 0;
-    margin: 0;
-}
-.main2{
-    width: full;
-    grid-area: 2/2/2/12;
-    background-color: #FCF2DD;
-    height: 1150px;
-    padding: 0;
-    margin: 0;
-}
-
-.main3{
-    width: full;
-    grid-area: 2/2/2/12;
-    background-color: #FCF2DD;
-    height: 1600px;
-    padding: 0;
-    margin: 0;
-}
-
 
 .content{
 
@@ -108,6 +82,16 @@ nav {
     & p {
         font-size: clamp(10px, 1vw, 30px);
     }
+}
+.content picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .content2 picture {
@@ -259,16 +243,7 @@ body {
             }
         }
     .main {
-        height: 980px;
-    }
-    .mainhalf {
-        height: 1100px;
-    }
-    .main2 {
-        height: 1350px;
-    }
-    .main3 {
-        height: 2150px;
+        height: auto;
     }
     footer {
         height: 30px;
@@ -361,6 +336,9 @@ body {
 @media (max-width: 992px) {
     .paragaphs {
     font-size: clamp(6px, 2vw, 12px);
+    }
+    .main {
+        height: auto;
     }
 }
 
