@@ -66,7 +66,7 @@ nav {
     margin-bottom: 25px;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 200px;
-    grid-auto-rows: 40px;
+    grid-auto-rows: auto;
     & .cedar {
         object-fit: cover;
         display: block;
@@ -249,6 +249,7 @@ body {
         height: 30px;
     }
     .content {
+                height: auto;
                 display: flex;
                 flex-direction: column;
                 & .first {
