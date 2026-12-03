@@ -55,6 +55,17 @@ nav {
     margin: 0;
 }
 
+.donation {
+    display: none
+}
+.donation_open {
+    & div {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    display: block
+}
 .content{
 
     list-style-type: none;
